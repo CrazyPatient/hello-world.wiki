@@ -14,3 +14,4 @@ public class HelloWorld {
                  }
 }
 ```
+markdown 문법을 활용하여 학습내용을 문서로 정리하는 습관을 만들자
